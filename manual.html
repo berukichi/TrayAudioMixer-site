@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TrayAudioMixer の使い方</title>
+<meta name="description" content="TrayAudioMixer の操作方法と設定の説明。">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">TrayAudioMixer</a>
+  <nav><a href="./">紹介</a><a href="manual.html" aria-current="page">使い方</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</div></header>
+
+<main>
+<h1>使い方</h1>
+<p class="lead">TrayAudioMixer はタスクトレイに常駐して、出力デバイスの音量を操作します。</p>
+
+<h2 id="tray">トレイのアイコン</h2>
+<p>アイコンには、いま Windows の既定になっている出力デバイスの音量が、弧と数字で表示されます。</p>
+<ul>
+  <li>Bluetooth のデバイスが既定のときは青、ミュート中は赤で表示します。</li>
+  <li>アイコンにマウスを置くと、デバイス名と音量が表示されます。</li>
+  <li><strong>左クリック</strong>: コントローラーを開きます。もう一度クリックすると閉じます。</li>
+  <li><strong>右クリック</strong>: メニューを開きます。</li>
+</ul>
+<div class="table-wrap"><table>
+  <tr><th>常に表示</th><td>コントローラーを出したままにします(下の「常に表示」を参照)。</td></tr>
+  <tr><th>設定...</th><td>設定画面を開きます。</td></tr>
+  <tr><th>終了</th><td>TrayAudioMixer を終了します。</td></tr>
+</table></div>
+<p>トレイにアイコンが見えないときは、タスクバーの「隠れているインジケーター」(<kbd>^</kbd>)の中を確認してください。Windows の「設定 → 個人用設定 → タスクバー → その他のシステムトレイアイコン」で常に表示させることもできます。</p>
+
+<h2 id="controller">コントローラー</h2>
+<figure>
+  <div class="shot"><img src="assets/mixer.svg" width="720" height="192" alt="ダイヤルが 1 列に並んだコントローラーの例"></div>
+  <figcaption>左から MASTER、PC 内蔵(既定のデバイス)、USB、Bluetooth(MASTER と連動中)、仮想オーディオ。既定のデバイスと連動中のデバイスは、MASTER と同じ音量になります。</figcaption>
+</figure>
+<p>ダイヤルは左から、MASTER、PC 内蔵のデバイス、USB 接続のデバイス、Bluetooth のデバイス、仮想オーディオデバイスの順に並びます。</p>
+
+<h3>ダイヤルの見方</h3>
+<ul>
+  <li><strong>上側の弧</strong>は音量です。8 時の位置が 0、4 時の位置が 100 です。</li>
+  <li><strong>中央の数字</strong>は音量です。MASTER は普段スピーカーのアイコンを表示し、マウスを置いたときだけ数字を表示します。</li>
+  <li><strong>下側の弧</strong>は MASTER との連動を表します。アクセント色なら連動中です。MASTER の下側の弧はオレンジです。</li>
+  <li>既定のデバイスと MASTER はアクセント色、Bluetooth のデバイスは青で表示します。ミュート中は中央にミュートのアイコンが出て、弧が薄くなります。</li>
+  <li>ダイヤルにマウスを置くと、デバイス名と操作の説明が表示されます。</li>
+</ul>
+
+<h3>ダイヤルの操作</h3>
+<div class="table-wrap"><table>
+  <tr><th>ドラッグ</th><td>音量を変えます。右か上へ動かすと上がり、左か下へ動かすと下がります。</td></tr>
+  <tr><th>マウスホイール</th><td>音量を 2 ずつ上げ下げします。</td></tr>
+  <tr><th>クリック</th><td>ミュートを切り替えます。</td></tr>
+  <tr><th>下側をクリック</th><td>そのデバイスを MASTER と連動させます。もう一度クリックすると連動を外します。</td></tr>
+  <tr><th>ダブルクリック</th><td>そのデバイスを Windows の既定の出力デバイスにします。</td></tr>
+  <tr><th>右クリック</th><td>そのデバイスで音を出しているアプリの一覧を開きます。</td></tr>
+</table></div>
+
+<h3 id="master">MASTER と連動</h3>
+<p>MASTER は既定のデバイスの音量です。MASTER を動かすと、既定のデバイスと、MASTER と連動させたデバイスがすべて同じ音量になります。既定のデバイスは常に MASTER と連動しています。</p>
+<p>たとえばスピーカーとヘッドセットを両方鳴らしているときに、ヘッドセットを連動させておくと、MASTER だけで両方の音量をそろえて変えられます。</p>
+
+<h3 id="apps">アプリごとの音量と出力先</h3>
+<p>ダイヤルを右クリックすると、そのデバイスで音を出しているアプリが一覧で表示されます。</p>
+<ul>
+  <li>アプリごとに音量とミュートを変えられます。</li>
+  <li>「出力先」で、そのアプリの音を別のデバイスから出すように変えられます。「既定の割り当てに戻す」で元に戻ります。</li>
+</ul>
+
+<h3 id="always">閉じ方と「常に表示」</h3>
+<p>コントローラーは、ほかのウインドウをクリックすると自動で閉じます。トレイのメニューで「常に表示」をオンにすると、閉じずに出したままになります。このとき、ダイヤルのまわりの余白を左ボタンでドラッグすると移動でき、次に開いたときも同じ位置に表示されます。</p>
+
+<h2 id="settings">設定</h2>
+<p>トレイのアイコンを右クリックして「設定...」を選ぶと開きます。変更はすぐに反映されます。</p>
+<div class="table-wrap"><table>
+  <tr><th>出力デバイス</th><td>デバイスごとに、コントローラーに表示するかどうかと、MASTER と連動させるかどうかを選びます。</td></tr>
+  <tr><th>常に表示</th><td>トレイのメニューの「常に表示」と同じです。</td></tr>
+  <tr><th>ダイヤルの大きさ</th><td>60% から 160% の間で変えられます。</td></tr>
+  <tr><th>背景の不透明度</th><td>パネルの背景をどれだけ透かすかを変えます。</td></tr>
+  <tr><th>背景をぼかす</th><td>オンにすると後ろがすりガラスのようにぼけます。オフにするとそのまま透けます。</td></tr>
+  <tr><th>パネルの色</th><td>既定の暗い灰色か、好きな色を選べます。明るい色を選ぶと文字は自動で暗い色になります。</td></tr>
+  <tr><th>アクセント色</th><td>Windows のアクセント色を使うか、好きな色を選べます。トレイのアイコンの弧にも使われます。</td></tr>
+  <tr><th>起動</th><td>Windows の起動時に TrayAudioMixer を起動するかどうかを選びます。Windows の設定でスタートアップがオフになっているときは、「設定 → アプリ → スタートアップ」で許可してください。</td></tr>
+  <tr><th>このアプリについて</th><td>バージョンと、使っているソフトウェアのライセンスを表示します。</td></tr>
+</table></div>
+
+<h2 id="notes">ご注意</h2>
+<div class="note">
+  <p>既定のデバイスの切り替えと、アプリごとの出力先の変更には、Windows の公開されていない機能を使っています。Windows の更新でこれらの機能が使えなくなった場合は、その操作だけができなくなり、ほかの機能はそのまま使えます。</p>
+</div>
+
+<h2 id="faq">よくある質問</h2>
+<h3>デバイスが表示されません</h3>
+<p>設定の「出力デバイス」で「表示」がオンになっているか確認してください。無効になっているデバイスや、接続されていない Bluetooth のデバイスは表示されません。</p>
+<h3>二重に起動してしまいませんか</h3>
+<p>すでに起動しているときにスタートメニューから開くと、新しく起動せずに、動いている TrayAudioMixer のコントローラーが開きます。</p>
+<h3>アンインストールするには</h3>
+<p>Windows の「設定 → アプリ → インストールされているアプリ」から TrayAudioMixer をアンインストールしてください。設定もあわせて削除されます。</p>
+</main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 berukichi</span>
+  <a href="./">紹介</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="https://github.com/berukichi/TrayAudioMixer-site/issues">お問い合わせ</a>
+</div></footer>
+</body>
+</html>

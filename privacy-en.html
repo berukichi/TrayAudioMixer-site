@@ -17,19 +17,25 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: 2026-12-11 ・ <a href="privacy.html">日本語</a></p>
+<p class="date">Last updated: 2026-12-26 ・ <a href="privacy.html">日本語</a></p>
 <section id="en" lang="en">
-<p>TrayAudioMixer ("the app") is an app for controlling audio volume on Windows.</p>
+<p>TrayAudioMixer ("the app") is an app for controlling audio volume on Windows. It also has an experimental feature, off by default, that helps you notice sounds in your room while you wear earphones.</p>
 <h3>Information we collect</h3>
-<p><strong>The app does not collect any personal or other information. It does not communicate with the internet or any external server.</strong> It contains no advertising, analytics, or telemetry.</p>
+<p><strong>The app does not collect any personal or other information. It does not send audio or any other information to the internet or any external server.</strong> It contains no advertising, analytics, or telemetry.</p>
 <h3>Information processed on your PC</h3>
 <p>The app processes the following information only on your PC, as needed for it to work. None of it is sent off your PC.</p>
 <ul>
 <li>Names, volume levels, and mute states of audio devices, and the names of apps playing audio (to show them in the mixer)</li>
-<li>While the spectrum display is on, the sound being played (to show its frequency levels). Only the latest moment is analyzed in memory; nothing is recorded or saved, and the microphone is not used. The spectrum display is off by default</li>
+<li>While the spectrum display is on, the sound being played (to show its frequency levels). Only the latest moment is analyzed in memory; nothing is recorded or saved, and the spectrum display does not use the microphone. It is off by default</li>
+<li>While "sound alerts" (<span lang="ja">外の音の検知</span>, from version 1.4.0.0) is on, the sound from the microphone you chose (to recognize knocks on the door and the intercom sound you registered). Only the pitch and loudness of the latest sound, about 10 seconds at most, are examined in memory; nothing is recorded, saved, or sent. This feature is off by default and asks for confirmation when you turn it on. The microphone is closed while the screen is locked, during sleep, while the feature is paused, and after a long time without any input or playback</li>
+<li>While the window for registering your intercom is open, the sounds it hears are kept in memory so that you can listen and confirm. They are discarded when the window closes. Only numbers that describe which pitches sounded when are kept in the settings, and you can delete them there</li>
 <li>Names of connected Bluetooth devices (to identify Bluetooth devices and show them in a distinct color)</li>
-<li>The app's settings (visible devices, window position, colors, etc.) and its diagnostic log, stored only in the app's own data folder and removed when the app is uninstalled.</li>
+<li>The app's settings (visible devices, window position, colors, the numbers that describe registered sounds, etc.) and its diagnostic log (for sound alerts: time, score, loudness), stored only in the app's own data folder and removed when the app is uninstalled.</li>
 </ul>
+<h3>Turning the microphone off</h3>
+<p>Turn off "<span lang="ja">外の音を知らせる</span>" in the app's settings and the microphone closes right away. You can also block the app from using the microphone in Windows Settings &gt; Privacy &amp; security &gt; Microphone.</p>
+<h3>Downloads by Windows</h3>
+<p>Only when you press "<span lang="ja">NPU を準備する</span>" on a PC with an NPU, Windows downloads from Microsoft the component needed to run calculations on the NPU. The app sends neither microphone audio nor your settings.</p>
 <h3>Sharing with third parties</h3>
 <p>Because the app collects no information, it shares none with third parties.</p>
 <h3>Contact</h3>
